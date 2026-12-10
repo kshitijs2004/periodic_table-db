@@ -1,0 +1,11 @@
+# Logs
+*.log
+
+# PostgreSQL
+*.sql_backup
+pgdata/
+
+# Editors and OS files
+.DS_Store
+.vscode/
+.idea/
